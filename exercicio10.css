@@ -1,0 +1,98 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+#cabecalho-principal {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    padding: 20px 50px; 
+    color: white; 
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+body {
+    background-color: #00001a;
+    color: #ffffff; 
+    font-family: Arial, sans-serif; 
+}
+
+.logo {
+    float: left; 
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.menu-navegacao {
+    float: right; 
+}
+
+.menu-navegacao a {
+    color: white; 
+    text-decoration: none; 
+    margin-left: 20px;
+    padding: 5px 10px;
+}
+#destaque-universo {
+    min-height: 700px; 
+    position: relative;
+    background-image: url('universo.jpg'); 
+    background-size: cover;
+    background-position: center center; 
+    background-repeat: no-repeat;
+    
+    color: white;
+    
+    padding-top: 200px;
+    padding-bottom: 200px;
+}
+
+#destaque-universo .conteudo-centralizado {
+    text-align: center;
+}
+.botao-decolar {
+    display: inline-block; 
+    background-color: #ca8d1d; 
+    color: #1a1a33; 
+    text-decoration: none;
+    font-weight: bold;
+    padding: 15px 30px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#topicos-espaciais {
+    padding: 80px 50px; 
+    text-align: center;
+}
+
+.card-espaco {
+    float: left;   
+    width: 30%; 
+    margin-left: 2.5%;  
+    padding: 30px;
+    background-color: #0b0b30;
+    background-image: url('card.avif');
+    border-radius: 8px;
+    min-height: 250px; 
+    text-align: left;
+}
+.limpar-float {
+    clear: both;
+    display: block;
+    height: 0;
+    visibility: hidden;
+}
+
+#rodape {
+    background-color: #0b0b30; 
+    text-align: center; 
+    padding: 20px 0; 
+    color: #ffffff; 
+    font-size: 0.9em; 
+    margin-top: 50px; 
+}
